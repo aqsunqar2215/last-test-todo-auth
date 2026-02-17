@@ -1,0 +1,11 @@
+services:
+  backend:
+    build:
+      context: ./backend
+    environment:
+      PORT: 4000
+      JWT_SECRET: very_secret_key_for_local_dev
+    ports:
+      - "43000:4000"
+    volumes:
+      - ./backend/data:/app/data
